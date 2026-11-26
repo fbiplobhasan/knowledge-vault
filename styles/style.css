@@ -1,0 +1,115 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#nav {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+.nav-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nav .nav-parent ul li a {
+  text-decoration: none;
+}
+#nav .nav-parent ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+/* banner style */
+#banner {
+  width: 1600px;
+  height: 674px;
+  background: url("../assets/hero-bg.png") no-repeat center / cover;
+  background-repeat: no-repeat;
+  margin: 0 auto;
+}
+
+.text-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+#banner .text-container h2 {
+  font-size: 60px;
+  margin-bottom: 16px;
+}
+#banner .text-container p {
+  font-size: 18px;
+  color: #ffffff;
+  line-height: 24px;
+}
+
+#banner .btn-1 {
+  padding: 16px 46px;
+  background-color: #469165;
+  border: none;
+  border-radius: 4px;
+}
+#banner .btn-2 {
+  padding: 16px 46px;
+  border-radius: 4px;
+}
+
+#card {
+  max-width: 1360px;
+  margin: 130px auto;
+  text-align: center;
+}
+
+.card-parent {
+  display: flex;
+}
+
+#card .card-parent img {
+  background-color: burlywood;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 50px;
+}
+
+.card {
+  width: 322px;
+  height: 300px;
+  box-shadow: 0 6px 12px 0 #00000027;
+  padding: 20px;
+}
+
+#knowledge {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.check img {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.check p {
+  margin: 0;
+}
+
+.knowledge-parent {
+  display: flex;
+  gap: 50px;
+}
