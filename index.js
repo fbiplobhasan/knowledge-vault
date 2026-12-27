@@ -217,3 +217,192 @@
 // } else {
 //   console.log(price);
 // }
+
+// const money = 300;
+// const popCornPrice = 40;
+
+// if (money >= 300) {
+//   console.log("Going to watch a movie");
+
+//   if (popCornPrice >= 50) {
+//     console.log("Buying PopCorn");
+//   } else {
+//     console.log("PopCorn is Expensive");
+//   }
+// } else {
+//   console.log("Home Alone!");
+// }
+
+// const money = 300;
+// const popCornPrice = 60;
+
+// if (money >= 300) {
+//   console.log("Going to watch a movie");
+
+//   if (popCornPrice >= 50) {
+//     console.log("Buying popCorn");
+//   } else {
+//     console.log("popCorn very Expensive");
+//   }
+// } else {
+//   console.log("Home Alone");
+// }
+
+// const isLeader = false;
+
+// if (isLeader) {
+//   console.log("Government money is my money");
+// } else {
+//   console.log(isLeader);
+// }
+
+// const isPassed = false;
+// if (!isPassed) {
+//   /* akhane isPassed == false atar kaj !isPassed diye hocce
+//    */
+//   console.log("Aj khawa dawa bondho.");
+// }
+
+// const age = 18;
+
+// age >= 20
+//   ? console.log("Eligible for vote")
+//   : console.log("Not Eligible for vote");
+
+// let price = 500;
+// let isLeader = false;
+
+// price = isLeader === true ? console.log(0) : console.log(price + 100);
+
+// let price = 500;
+// let isLeader = false;
+
+// if (isLeader === true) {
+//   price = 0;
+//   console.log(price);
+// } else {
+//   price = price + 100;
+//   console.log(price);
+// }
+
+// const numbers = [12, 56, 87, 86, 74, 86];
+// console.log(numbers[2]);
+// const size = numbers.length;
+// console.log(size);
+
+// const numbers2 = [12, 56, 87, 86, 74, 86];
+// numbers2[3] = 100;
+// numbers2.push(10);
+// console.log(numbers2);
+
+// const numbers2 = [12, 56, 87, 86, 74, 86, 10];
+// numbers2[3] = 100;
+// numbers2.pop();
+// console.log(numbers2);
+
+// const numbers2 = [12, 56, 87, 86, 74, 86, 10];
+// numbers2[3] = 100;
+// numbers2.shift();
+// console.log(numbers2);
+
+// const numbers2 = [12, 56, 87, 86, 74, 86, 10];
+// numbers2[3] = 100;
+// numbers2.unshift(80);
+// console.log(numbers2);
+
+// const numbers2 = [12, 56, 87, 86, 74, 86, 10];
+// numbers2[3] = 100;
+// const exist = numbers2.includes(86);
+// console.log(exist);
+
+// const numbers2 = [12, 56, 87, 86, 74, 87, 10];
+// const exist = numbers2.indexOf(86);
+// console.log(exist);
+
+// const numbers2 = [86, 56, 74, 15, 22, 98, 32, 70];
+// for (const num of numbers2) {
+//   console.log(num);
+// }
+
+// const fruits = ["watermelon", "orange", "apple", "jackfruit", "banana"];
+
+// for (const item of fruits) {
+//   console.log(item);
+// }
+
+// let num = 0;
+// while (num <= 5) {
+//   console.log(num);
+//   num = num + 1;
+//   //   avabeo kora jay
+//   //   num += 1;
+//   //   num++;
+// }
+
+// let num = 0;
+// while (num < 5) {
+//   console.log("bamboo eating high schools");
+//   num++;
+// }
+// let num = 1;
+// while (num < 10) {
+//   console.log(num);
+//   num++;
+// }
+
+// let num = 1;
+// let sum = 0;
+
+// while (num <= 10) {
+//   console.log(num);
+//   sum = sum + num;
+//   num++;
+// }
+
+// console.log("Sum: ", sum);
+
+// for (let i = 50; i <= 100; i++) {
+//   console.log(i);
+// }
+
+// let sum = 0;
+// for (let i = 11; i <= 20; i++) {
+//   sum = sum + i;
+// }
+// console.log("Sum of numbers 11 to 20 is: ", sum);
+
+// for (i = 0; i <= 20; i++) {
+//   if (i % 2 == 0) {
+//     console.log(i);
+//   }
+// }
+
+// for (i = 1; i <= 20; i++) {
+//   if (i % 2 == 1) {
+//     console.log(i);
+//   }
+// }
+
+// for (let i = 1; i < 30; i++) {
+//   if (i % 5 == 0) {
+//     console.log(i);
+//   }
+// }
+
+// for (let i = 1; i < 30; i++) {
+//   if (i % 3 == 0) {
+//     console.log(i);
+//   }
+// }
+
+// for (let i = 1; i <= 30; i++) {
+//   if (i % 3 == 0 || i % 5 == 0) {
+//     console.log(i);
+//   }
+// }
+
+for (let i = 1; i <= 30; i++) {
+  if (i % 5 == 0 && i % 3 == 0) {
+    console.log(i);
+  }
+}
