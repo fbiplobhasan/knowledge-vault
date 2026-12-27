@@ -401,8 +401,279 @@
 //   }
 // }
 
-for (let i = 1; i <= 30; i++) {
-  if (i % 5 == 0 && i % 3 == 0) {
-    console.log(i);
-  }
-}
+// for (let i = 1; i <= 30; i++) {
+//   if (i % 5 == 0 && i % 3 == 0) {
+//     console.log(i);
+//   }
+// }
+
+// for (let i = 0; i < 15; i++) {
+//   console.log(i);
+//   if (i > 7) {
+//     break;
+//   }
+// }
+
+// for (let i = 0; i < 15; i++) {
+//   console.log(i);
+//   if (i >= 7) {
+//     break;
+//   }
+// }
+
+// for (let i = 0; i < 10; i++) {
+//   if (i % 2 == 0) {
+//     continue;
+//   }
+//   console.log(i);
+// }
+
+// for (let i = 1; i < 10; i++) {
+//   if (i % 2 === 1) {
+//     continue;
+//   }
+//   console.log(i);
+// }
+
+// const person = {
+//   name: "sodor uddin",
+//   age: 25,
+//   profession: "developer",
+//   salary: 25000,
+//   married: true,
+//   "fav place": ["bandarban", "saintmartin", "kuakata"],
+// };
+
+// const propertyName = "profession";
+
+// console.log(person["fav place"]);
+// console.log(person["married"]);
+// console.log(person.salary);
+// console.log(person["profession"]);
+// console.log(person[propertyName]);
+
+// const cricketer = {
+//   position: 4,
+//   specialty: "better",
+//   age: 24,
+//   runs: 8000,
+// };
+// console.log(cricketer.position);
+// console.log(cricketer["runs"]);
+
+// cricketer.position = 1;
+// cricketer.runs = 9000;
+
+// console.log(cricketer.position);
+// console.log(cricketer.runs);
+
+// const college = {
+//   name: "vnc",
+//   class: ["11", "12"],
+//   events: ["science fair", "bijoy dibos", "21 feb"],
+//   unique: {
+//     color: "blue",
+//     result: {
+//       gpa: 5,
+//       merit: "top",
+//     },
+//   },
+// };
+
+// console.log(college.unique.color);
+// console.log(college.unique.result.gpa);
+// console.log(college.events[2]);
+
+// const computer = {
+//   brand: "lenovo",
+//   price: 35000,
+//   processor: "intel",
+//   ssd: "512gb",
+// };
+
+// // const keys = Object.keys(computer);
+// // console.log(keys);
+
+// const values = Object.values(computer);
+// console.log(values);
+
+// const profile = {
+//   name: "Rahim",
+//   age: 28,
+//   city: "Dhaka",
+// };
+
+// const profileKeys = Object.keys(profile);
+// const hasName = profileKeys.includes("name");
+// console.log(hasName);
+
+// // if ("email" in profile) {
+// //   console.log("email exist");
+// // } else {
+// //   console.log("No email. No spam.");
+// // }
+
+// if (profile.hasOwnProperty("email")) {
+//   console.log("email niye boroloki dekhai");
+// } else {
+//   console.log("Email cara jibon.");
+// }
+
+// if (profile.city === "Dhaka") {
+//   console.log("Dhaka jamer shohor");
+// } else {
+//   console.log("Aram sob gram a");
+// }
+
+// const person = {
+//   name: "Alice",
+//   age: 25,
+//   country: "Bangladesh",
+// };
+
+// const entries = Object.entries(person);
+// console.log(entries);
+
+// const profile = {
+//   name: "Rahim",
+//   age: 28,
+//   city: "Dhaka",
+// };
+
+// for (const key in profile) {
+//   const value = profile[key];
+//   console.log(key, value);
+// }
+
+// const profile = {
+//   name: "Rahim",
+//   age: 28,
+//   city: "Dhaka",
+// };
+
+// const keys = Object.keys(profile);
+// for (const key of keys) {
+//   console.log(key, profile[key]);
+// }
+
+// const profile = {
+//   name: "Rahim",
+//   age: 28,
+//   city: "Dhaka",
+// };
+
+// delete profile.age;
+// console.log(profile);
+
+// const adminUser = {
+//   username: "admin",
+//   email: "admin@example.com",
+//   role: "superAdmin",
+// };
+
+// Object.freeze(adminUser);
+
+// adminUser.role = "user";
+
+// ((adminUser.password = "123456"), delete adminUser.email);
+
+// console.log(adminUser);
+
+// const user = {
+//   username: "johndoe",
+//   email: "john.do@example.com",
+//   password: "oldpassword",
+// };
+
+// Object.seal(user);
+
+// user.password = "newpassword";
+// user.age = 30;
+// delete user.email;
+
+// console.log(user);
+
+// function doubleIt(number) {
+//   const doubled = number * 2;
+//   console.log(doubled);
+// }
+
+// doubleIt(15);
+// doubleIt(88);
+// doubleIt(873);
+
+// function doubleIt(number) {
+//   const doubled = number * 2;
+//   console.log(doubled);
+// }
+
+// doubleIt(15);
+// doubleIt(88);
+// doubleIt(873);
+
+// function square(number) {
+//   const borgo = number * number;
+//   console.log(borgo);
+// }
+
+// square(4);
+// square(12);
+
+// function add(num1, num2) {
+//   const sum = num1 + num2;
+//   console.log(sum);
+// }
+
+// add(5, 71);
+
+// function addAll(a, b, c, d, e, f, g) {
+//   const total = a + b + c + d + e + f + g;
+//   console.log(total);
+// }
+
+// addAll(5, 8, 6, 4, 8, 9, 8);
+
+// function difference(num1, num2) {
+//   const diff = num1 - num2;
+//   console.log(num1, num2, "difference is", diff);
+// }
+// const fatherAge = 40;
+// const myAge = 10;
+
+// difference(fatherAge, myAge);
+
+// function differenceAge(n, m) {
+//   const dif = n - m;
+//   console.log(dif);
+// }
+
+// const father = 40;
+// const son = 20;
+
+// differenceAge(father, son);
+
+// function addNumbers(a, b) {
+//   console.log(arguments);
+//   return a + b;
+// }
+
+// const result = addNumbers(5, 8, 9, 6);
+// console.log(result);
+
+// function addNumbers(a, b) {
+//   let sum = 0;
+//   for (const num of arguments) {
+//     sum = sum + num;
+//   }
+//   console.log(sum);
+// }
+
+// addNumbers(5, 8, 9, 6);
+
+// function tenTimes(number) {
+//   const result = number * 10;
+//   return result;
+// }
+
+// const output = tenTimes(80);
+// console.log(output);
